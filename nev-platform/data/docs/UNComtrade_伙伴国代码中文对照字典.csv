@@ -1,0 +1,311 @@
+﻿伙伴国代码,中文名称,官方英文名,ISO3
+0,世界/全球合计,World,W00
+4,阿富汗,Afghanistan,AFG
+8,阿尔巴尼亚,Albania,ALB
+10,南极洲,Antarctica,ATA
+12,阿尔及利亚,Algeria,DZA
+16,美属萨摩亚,American Samoa,ASM
+20,安道尔,Andorra,AND
+24,安哥拉,Angola,AGO
+28,安提瓜和巴布达,Antigua and Barbuda,ATG
+31,阿塞拜疆,Azerbaijan,AZE
+32,阿根廷,Argentina,ARG
+36,澳大利亚,Australia,AUS
+40,奥地利,Austria,AUT
+44,巴哈马,Bahamas,BHS
+48,巴林,Bahrain,BHR
+50,孟加拉国,Bangladesh,BGD
+51,亚美尼亚,Armenia,ARM
+52,巴巴多斯,Barbados,BRB
+56,比利时,Belgium,BEL
+58,,Belgium-Luxembourg (...1998),BEL
+60,百慕大,Bermuda,BMU
+64,不丹,Bhutan,BTN
+68,玻利维亚,Bolivia (Plurinational State of),BOL
+70,波黑,Bosnia Herzegovina,BIH
+72,博茨瓦纳,Botswana,BWA
+74,布韦岛,Bouvet Island,BVT
+76,巴西,Brazil,BRA
+80,,Br. Antarctic Terr.,ATB
+84,伯利兹,Belize,BLZ
+86,英属印度洋领地,Br. Indian Ocean Terr.,IOT
+90,所罗门群岛,Solomon Isds,SLB
+92,英属维尔京群岛,Br. Virgin Isds,VGB
+96,文莱,Brunei Darussalam,BRN
+100,保加利亚,Bulgaria,BGR
+104,缅甸,Myanmar,MMR
+108,布隆迪,Burundi,BDI
+112,白俄罗斯,Belarus,BLR
+116,柬埔寨,Cambodia,KHM
+120,喀麦隆,Cameroon,CMR
+124,加拿大,Canada,CAN
+129,加勒比其他(未另列明),"Caribbean, nes",A49
+132,佛得角,Cabo Verde,CPV
+136,开曼群岛,Cayman Isds,CYM
+140,中非共和国,Central African Rep.,CAF
+144,斯里兰卡,Sri Lanka,LKA
+148,乍得,Chad,TCD
+152,智利,Chile,CHL
+156,中国,China,CHN
+158,中国台湾,"Taiwan, Province of China",TWN
+162,圣诞岛,Christmas Isds,CXR
+166,科科斯群岛,Cocos Isds,CCK
+170,哥伦比亚,Colombia,COL
+174,科摩罗,Comoros,COM
+175,马约特,Mayotte (Overseas France),MYT
+178,刚果(布),Congo,COG
+180,刚果(金),Dem. Rep. of the Congo,COD
+184,库克群岛,Cook Isds,COK
+188,哥斯达黎加,Costa Rica,CRI
+191,克罗地亚,Croatia,HRV
+192,古巴,Cuba,CUB
+196,塞浦路斯,Cyprus,CYP
+200,,Czechoslovakia (...1992),CSK
+203,捷克,Czechia,CZE
+204,贝宁,Benin,BEN
+208,丹麦,Denmark,DNK
+212,多米尼克,Dominica,DMA
+214,多米尼加,Dominican Rep.,DOM
+218,厄瓜多尔,Ecuador,ECU
+221,东欧其他(未另列明),"Eastern Europe, nes",E29
+222,萨尔瓦多,El Salvador,SLV
+226,赤道几内亚,Equatorial Guinea,GNQ
+230,,Ethiopia (...1992),ETH
+231,埃塞俄比亚,Ethiopia,ETH
+232,厄立特里亚,Eritrea,ERI
+233,爱沙尼亚,Estonia,EST
+234,法罗群岛,Faroe Isds,FRO
+238,福克兰群岛(马尔维纳斯),Falkland Isds (Malvinas),FLK
+239,南乔治亚和南桑威奇,South Georgia and the South Sandwich Islands,SGS
+242,斐济,Fiji,FJI
+246,芬兰,Finland,FIN
+248,奥兰群岛,Åland Islands ,ALA
+250,法国,Metropolitan France,FRA
+251,法国(含摩纳哥旧码),France,FRA
+254,法属圭亚那,French Guiana (Overseas France),GUF
+258,法属波利尼西亚,French Polynesia,PYF
+260,法属南部领地,Fr. South Antarctic Terr.,ATF
+262,吉布提,Djibouti,DJI
+266,加蓬,Gabon,GAB
+268,格鲁吉亚,Georgia,GEO
+270,冈比亚,Gambia,GMB
+275,巴勒斯坦,State of Palestine,PSE
+276,德国,Germany,DEU
+278,,Dem. Rep. of Germany (...1990),DDR
+280,,Fed. Rep. of Germany (...1990),DEU
+288,加纳,Ghana,GHA
+290,北非其他(未另列明),"Northern Africa, nes",F49
+292,直布罗陀,Gibraltar,GIB
+296,基里巴斯,Kiribati,KIR
+300,希腊,Greece,GRC
+304,格陵兰,Greenland,GRL
+308,格林纳达,Grenada,GRD
+312,瓜德罗普,Guadeloupe (Overseas France),GLP
+316,关岛,Guam,GUM
+320,危地马拉,Guatemala,GTM
+324,几内亚,Guinea,GIN
+328,圭亚那,Guyana,GUY
+332,海地,Haiti,HTI
+334,赫德岛和麦克唐纳群岛,Heard Island and McDonald Islands,HMD
+336,梵蒂冈,Holy See (Vatican City State),VAT
+340,洪都拉斯,Honduras,HND
+344,中国香港,"China, Hong Kong SAR",HKG
+348,匈牙利,Hungary,HUN
+352,冰岛,Iceland,ISL
+356,印度(1974年前历史码),India (...1974),IND
+360,印度尼西亚,Indonesia,IDN
+364,伊朗,Iran,IRN
+368,伊拉克,Iraq,IRQ
+372,爱尔兰,Ireland,IRL
+376,以色列,Israel,ISR
+380,意大利,Italy,ITA
+384,科特迪瓦,Côte d'Ivoire,CIV
+388,牙买加,Jamaica,JAM
+392,日本,Japan,JPN
+398,哈萨克斯坦,Kazakhstan,KAZ
+400,约旦,Jordan,JOR
+404,肯尼亚,Kenya,KEN
+408,朝鲜,Dem. People's Rep. of Korea,PRK
+410,韩国,Rep. of Korea,KOR
+412,科索沃,Kosovo,_KS
+414,科威特,Kuwait,KWT
+417,吉尔吉斯斯坦,Kyrgyzstan,KGZ
+418,老挝,Lao People's Dem. Rep.,LAO
+422,黎巴嫩,Lebanon,LBN
+426,莱索托,Lesotho,LSO
+428,拉脱维亚,Latvia,LVA
+430,利比里亚,Liberia,LBR
+434,利比亚,Libya,LBY
+438,列支敦士登,Liechtenstein ,LIE
+440,立陶宛,Lithuania,LTU
+442,卢森堡,Luxembourg,LUX
+446,中国澳门,"China, Macao SAR",MAC
+450,马达加斯加,Madagascar,MDG
+454,马拉维,Malawi,MWI
+457,,Sarawak,_SK
+458,马来西亚,Malaysia,MYS
+459,,Peninsula Malaysia (...1963),_PM
+461,,Sabah (...1963),_SH
+462,马尔代夫,Maldives,MDV
+466,马里,Mali,MLI
+470,马耳他,Malta,MLT
+471,中美洲共同市场(未另列明),"CACM, nes",R91
+472,非洲CAMEU区域(未另列明),"Africa CAMEU region, nes",_AC
+473,拉美一体化协会(LAIA),"LAIA, nes",A79
+474,马提尼克,Martinique (Overseas France),MTQ
+478,毛里塔尼亚,Mauritania,MRT
+480,毛里求斯,Mauritius,MUS
+484,墨西哥,Mexico,MEX
+488,中途岛,Midway Islands,_MI
+490,其他亚洲地区(未另列明),"Other Asia, nes",S19
+492,摩纳哥,"Europe EU, nes",MCO
+496,蒙古,Mongolia,MNG
+498,摩尔多瓦,Rep. of Moldova,MDA
+499,黑山,Montenegro,MNE
+500,蒙特塞拉特,Montserrat,MSR
+504,摩洛哥,Morocco,MAR
+508,莫桑比克,Mozambique,MOZ
+512,阿曼,Oman,OMN
+516,纳米比亚,Namibia,NAM
+520,瑙鲁,Naoero,NRU
+524,尼泊尔,Nepal,NPL
+527,大洋洲其他(未另列明),"Oceania, nes",O19
+528,荷兰,Netherlands,NLD
+530,,Netherlands Antilles (...2010),ANT
+531,库拉索,Curaçao,CUW
+532,,Netherlands Antilles and Aruba (...1985),ANT
+533,阿鲁巴,Aruba,ABW
+534,荷属圣马丁,Saint Maarten,SXM
+535,荷属加勒比(博内尔等),Bonaire,BES
+536,中立区,Neutral Zone,NTZ
+540,新喀里多尼亚,New Caledonia,NCL
+548,瓦努阿图,Vanuatu,VUT
+554,新西兰,New Zealand,NZL
+558,尼加拉瓜,Nicaragua,NIC
+562,尼日尔,Niger,NER
+566,尼日利亚,Nigeria,NGA
+568,其他欧洲(未另列明),"Other Europe, nes",E19
+570,纽埃,Niue,NIU
+574,诺福克岛,Norfolk Isds,NFK
+577,非洲其他(未另列明),"Other Africa, nes",F19
+578,挪威,"Norway, excluding Svalbard and Jan Mayen",NOR
+579,挪威(UN贸易旧码),Norway,NOR
+580,北马里亚纳群岛,N. Mariana Isds,MNP
+581,美国本土外小岛屿,United States Minor Outlying Islands,UMI
+582,太平洋岛屿(历史码),Pacific Isds (...1991),PCI
+583,密克罗尼西亚,FS Micronesia,FSM
+584,马绍尔群岛,Marshall Isds,MHL
+585,帕劳,Palau,PLW
+586,巴基斯坦,Pakistan,PAK
+588,,East and West Pakistan (...1971),PAK
+590,,"Panama, excl.Canal Zone (...1977)",PAN
+591,巴拿马,Panama,PAN
+592,,Panama-Canal-Zone (...1977),PCZ
+598,巴布亚新几内亚,Papua New Guinea,PNG
+600,巴拉圭,Paraguay,PRY
+604,秘鲁,Peru,PER
+608,菲律宾,Philippines,PHL
+612,皮特凯恩群岛,Pitcairn,PCN
+616,波兰,Poland,POL
+620,葡萄牙,Portugal,PRT
+624,几内亚比绍,Guinea-Bissau,GNB
+626,东帝汶,Timor-Leste,TLS
+630,波多黎各,Puerto Rico ,PRI
+634,卡塔尔,Qatar,QAT
+636,美洲其他(未另列明),"Rest of America, nes",A79
+637,波多黎各,"North America and Central America, nes",A59
+638,留尼汪,Réunion (Overseas France),REU
+642,罗马尼亚,Romania,ROU
+643,俄罗斯,Russian Federation,RUS
+646,卢旺达,Rwanda,RWA
+647,琉球群岛,Ryukyu Isd,_RI
+652,圣巴泰勒米,Saint Barthélemy,BLM
+654,圣赫勒拿,Saint Helena,SHN
+658,,"Saint Kitts, Nevis and Anguilla (...1980)",KNA
+659,圣基茨和尼维斯,Saint Kitts and Nevis,KNA
+660,安圭拉,Anguilla,AIA
+662,圣卢西亚,Saint Lucia,LCA
+663,法属圣马丁,Saint Martin (French part) ,MAF
+666,圣皮埃尔和密克隆,Saint Pierre and Miquelon,SPM
+670,圣文森特和格林纳丁斯,Saint Vincent and the Grenadines,VCT
+674,圣马力诺,San Marino,SMR
+678,圣多美和普林西比,Sao Tome and Principe,STP
+682,沙特阿拉伯,Saudi Arabia,SAU
+686,塞内加尔,Senegal,SEN
+688,塞尔维亚,Serbia,SRB
+690,塞舌尔,Seychelles,SYC
+694,塞拉利昂,Sierra Leone,SLE
+697,欧洲EFTA其他(未另列明),"Europe EFTA, nes",R20
+698,,"Sikkim, Protectorate of India (...1974)",_SM
+699,印度,India,IND
+702,新加坡,Singapore,SGP
+703,斯洛伐克,Slovakia,SVK
+704,越南,Viet Nam,VNM
+705,斯洛文尼亚,Slovenia,SVN
+706,索马里,Somalia,SOM
+710,南非,South Africa,ZAF
+711,,Southern African Customs Union (...1999),ZA1
+716,津巴布韦,Zimbabwe,ZWE
+717,,Rhodesia Nyas (...1964),_RN
+720,,Dem. Yemen (...1990),YMD
+724,西班牙,Spain,ESP
+728,南苏丹,South Sudan,SSD
+729,苏丹,Sudan,SDN
+732,西撒哈拉,Western Sahara,ESH
+736,,Sudan (...2011),SDN
+740,苏里南,Suriname,SUR
+744,斯瓦尔巴和扬马延,Svalbard and Jan Mayen Islands ,SJM
+748,斯威士兰,Eswatini,SWZ
+752,瑞典,Sweden,SWE
+756,瑞士,Switzerland ,CHE
+757,瑞士(UN贸易码),Switzerland,CHE
+760,叙利亚,Syria,SYR
+762,塔吉克斯坦,Tajikistan,TJK
+764,泰国,Thailand,THA
+768,多哥,Togo,TGO
+772,托克劳,Tokelau,TKL
+776,汤加,Tonga,TON
+780,特立尼达和多巴哥,Trinidad and Tobago,TTO
+784,阿联酋,United Arab Emirates,ARE
+788,突尼斯,Tunisia,TUN
+792,土耳其,Türkiye,TUR
+795,土库曼斯坦,Turkmenistan,TKM
+796,特克斯和凯科斯群岛,Turks and Caicos Isds,TCA
+798,图瓦卢,Tuvalu,TUV
+800,乌干达,Uganda,UGA
+804,乌克兰,Ukraine,UKR
+807,北马其顿,North Macedonia,MKD
+810,,USSR (...1990),SUN
+818,埃及,Egypt,EGY
+826,英国,United Kingdom,GBR
+830,海峡群岛,Channel Islands ,_CI
+831,根西岛,Guernsey,GGY
+832,泽西岛,Jersey,JEY
+833,马恩岛,Isle of Man ,IMN
+834,坦桑尼亚,United Rep. of Tanzania,TZA
+835,,Tanganyika (...1964),_TK
+836,,Zanzibar and Pemba Isd (...1964),_ZP
+837,未指定(其他),Bunkers,X1 
+838,未指定/其他,Free Zones,X2 
+839,未指定,Special Categories,XX 
+840,美国,United States of America,USA
+841,,USA and Puerto Rico (...1980),USA
+842,美国(含属地旧码),USA,USA
+849,美属太平洋岛屿其他,US Misc. Pacific Isds,PUS
+850,美属维尔京群岛,US Virgin Isds (...1980),VIR
+854,布基纳法索,Burkina Faso,BFA
+858,乌拉圭,Uruguay,URY
+860,乌兹别克斯坦,Uzbekistan,UZB
+862,委内瑞拉,Venezuela,VEN
+866,,Dem. Rep. of Vietnam (...1974),VDR
+868,,Rep. of Vietnam (...1974),VNM
+872,威克岛,Wake Island,_WI
+876,瓦利斯和富图纳,Wallis and Futuna Isds,WLF
+879,西亚其他(未另列明),"Western Asia, nes",F97
+882,萨摩亚,Samoa,WSM
+886,,Arab Rep. of Yemen (...1990),YEM
+887,也门,Yemen,YEM
+890,,Yugoslavia (...1991),YUG
+891,,Serbia and Montenegro (...2005),SCG
+894,赞比亚,Zambia,ZMB
+899,区域(未另列明),"Areas, nes",_X 

@@ -1,0 +1,282 @@
+{
+  "generated_at": "2026-10-16T21:19:26",
+  "root": "nev-platform",
+  "raw_domain": "UNComtrade源",
+  "file_count": 68,
+  "total_bytes": 690248633,
+  "total_human": "0.64 GB",
+  "files": [
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_伙伴国代码中文对照字典.csv",
+      "size": 10906
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_全球NEV全产业链_OBJ02_2019.csv",
+      "size": 7582549
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_全球NEV全产业链_OBJ02_2020.csv",
+      "size": 7494194
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_全球NEV全产业链_OBJ02_2021.csv",
+      "size": 7821716
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_全球NEV全产业链_OBJ02_2022.csv",
+      "size": 8213222
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_全球NEV全产业链_OBJ02_2023.csv",
+      "size": 8773476
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_全球NEV全产业链_OBJ02_2024.csv",
+      "size": 8309209
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_全球NEV全产业链_OBJ02_2025.csv",
+      "size": 7443320
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_全球NEV全产业链_整合_分国别明细_2019-2025_2019.csv",
+      "size": 10010562
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_全球NEV全产业链_整合_分国别明细_2019-2025_2020.csv",
+      "size": 9786069
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_全球NEV全产业链_整合_分国别明细_2019-2025_2021.csv",
+      "size": 10234548
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_全球NEV全产业链_整合_分国别明细_2019-2025_2022.csv",
+      "size": 10706140
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_全球NEV全产业链_整合_分国别明细_2019-2025_2023.csv",
+      "size": 11261339
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_全球NEV全产业链_整合_分国别明细_2019-2025_2024.csv",
+      "size": 10554842
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_全球NEV全产业链_整合_分国别明细_2019-2025_2025.csv",
+      "size": 8985224
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_全球NEV全产业链_整合_报告国年度汇总_2019-2025.csv",
+      "size": 1318683
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_拆分说明.md",
+      "size": 1465
+    },
+    {
+      "path": "data/raw/UNComtrade源/UNComtrade/UNComtrade_整合数据_交付说明.md",
+      "size": 1880
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/HS全量6位码清单_6898.json",
+      "size": 994565
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/README_全行业采集说明.md",
+      "size": 4312
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/伙伴国英文全称字典.json",
+      "size": 12971
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/数据/UNComtrade_全行业_整合_分国别明细_2019-2025_2021.csv",
+      "size": 13788
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/数据/UNComtrade_全行业_整合_分国别明细_2019-2025_2022.csv",
+      "size": 17131
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/数据/UNComtrade_全行业_整合_分国别明细_2019-2025_2023.csv",
+      "size": 18455
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/数据/UNComtrade_全行业_整合_报告国年度汇总_2019-2025.csv",
+      "size": 1486
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/脚本/all_industry_crawler.py",
+      "size": 7568
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/脚本/build_all_industry_csv.py",
+      "size": 7218
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/采集状态/allind.lock",
+      "size": 5
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/采集状态/allind_export_done.txt",
+      "size": 5928
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/采集状态/allind_export_trade.jsonl",
+      "size": 611610
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/采集状态/allind_import_done.txt",
+      "size": 16
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/采集状态/allind_import_trade.jsonl",
+      "size": 51209
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/采集状态/crawler.log",
+      "size": 1380
+    },
+    {
+      "path": "data/raw/UNComtrade源/全行业/采集状态/progress_export.json",
+      "size": 108
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/.workbuddy/memory/automations/541d4960-531c-4429-9349-56aa494a1efc/memory.md",
+      "size": 7978
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/README_存储领域采集说明.md",
+      "size": 3941
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/country_A.txt",
+      "size": 475
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/country_B.txt",
+      "size": 476
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/storage_priority_reporters.txt",
+      "size": 1331
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/存储出口未完成任务清单.xlsx",
+      "size": 16373
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/存储领域HS码清单.json",
+      "size": 6904
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/存储领域HS编码清单(含中文名称).xlsx",
+      "size": 7490
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/存储领域reporters_官方码.json",
+      "size": 21813
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/数据/UNComtrade_存储领域_整合_分国别明细_2019-2025_2019.csv",
+      "size": 11393346
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/数据/UNComtrade_存储领域_整合_分国别明细_2019-2025_2020.csv",
+      "size": 11011474
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/数据/UNComtrade_存储领域_整合_分国别明细_2019-2025_2021.csv",
+      "size": 11284942
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/数据/UNComtrade_存储领域_整合_分国别明细_2019-2025_2022.csv",
+      "size": 11473610
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/数据/UNComtrade_存储领域_整合_分国别明细_2019-2025_2023.csv",
+      "size": 11509059
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/数据/UNComtrade_存储领域_整合_分国别明细_2019-2025_2024.csv",
+      "size": 11044650
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/数据/UNComtrade_存储领域_整合_分国别明细_2019-2025_2025.csv",
+      "size": 10725783
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/数据/UNComtrade_存储领域_整合_报告国年度汇总_2019-2025.csv",
+      "size": 708215
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/数据/存储领域_HS编码清单_2019-2025.csv",
+      "size": 7066
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/脚本/build_reporters_official.py",
+      "size": 6411
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/脚本/export_missing_report.py",
+      "size": 4254
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/脚本/make_hs_list.py",
+      "size": 4630
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/脚本/split_instances.py",
+      "size": 4598
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/脚本/storage_build.py",
+      "size": 8478
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/脚本/storage_crawler.py",
+      "size": 18242
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/采集状态/crawler.log",
+      "size": 107527
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/采集状态/progress_export.json",
+      "size": 104
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/采集状态/storage.lock",
+      "size": 5
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/采集状态/storage_export_done.txt",
+      "size": 551650
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/采集状态/storage_export_trade.jsonl",
+      "size": 461580229
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/采集状态_B/crawler.log",
+      "size": 6682
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/采集状态_B/progress_export.json",
+      "size": 105
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/采集状态_B/storage.lock",
+      "size": 5
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/采集状态_B/storage_export_done.txt",
+      "size": 303792
+    },
+    {
+      "path": "data/raw/UNComtrade源/存储/采集状态_B/storage_export_trade.jsonl",
+      "size": 18169901
+    }
+  ]
+}

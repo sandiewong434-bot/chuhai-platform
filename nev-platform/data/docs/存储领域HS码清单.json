@@ -1,0 +1,162 @@
+[
+  {
+    "code": "847170",
+    "text": "847170 - Units of automatic data processing machines; storage units",
+    "cn": "自动数据处理机器的存储单元"
+  },
+  {
+    "code": "847193",
+    "text": "847193 - Data processing machinery; storage units, whether or not presented with the rest of a system",
+    "cn": "数据处理机器的存储单元（可随系统一并报验）"
+  },
+  {
+    "code": "847330",
+    "text": "847330 - Machinery; parts and accessories (other than covers, carrying cases and the like) of the machines of heading no. 8471",
+    "cn": "8471所列机器用零件及附件（存储相关）"
+  },
+  {
+    "code": "852311",
+    "text": "852311 - Media, unrecorded; magnetic tapes, prepared, of a width not exceeding 4mm, for sound or similar recording of other phenomena (excluding products of chapter 37)",
+    "cn": "未录制磁性带（宽度≤4mm）"
+  },
+  {
+    "code": "852312",
+    "text": "852312 - Media, unrecorded; magnetic tapes, prepared, of a width exceeding 4mm but not exceeding 6.5mm, for sound or similar recording of other phenomena (excluding products of chapter 37)",
+    "cn": "未录制磁性带（4mm＜宽≤6.5mm）"
+  },
+  {
+    "code": "852313",
+    "text": "852313 - Media, unrecorded; magnetic tapes, prepared, of a width exceeding 6.5mm, for sound or similar recording of other phenomena (excluding products of chapter 37)",
+    "cn": "未录制磁性带（宽度＞6.5mm）"
+  },
+  {
+    "code": "852320",
+    "text": "852320 - Media, unrecorded; magnetic discs, prepared, for sound or similar recording of other phenomena (excluding products of chapter 37)",
+    "cn": "未录制磁盘（磁性）"
+  },
+  {
+    "code": "852321",
+    "text": "852321 - Magnetic media; cards incorporating a magnetic stripe, whether or not recorded, excluding products of Chapter 37",
+    "cn": "磁条卡（不论是否录制）"
+  },
+  {
+    "code": "852329",
+    "text": "852329 - Magnetic media; other than cards incorporating a magnetic stripe, whether or not recorded, excluding products of Chapter 37",
+    "cn": "其他磁性媒体（非磁条卡，不论是否录制）"
+  },
+  {
+    "code": "852330",
+    "text": "852330 - Media, unrecorded; cards incorporating a magnetic stripe, prepared, for sound or similar recording of other phenomena, (excluding products of chapter 37)",
+    "cn": "未录制磁卡（带磁条，供录音等用）"
+  },
+  {
+    "code": "852340",
+    "text": "852340 - Optical media, whether or not recorded, excluding products of Chapter 37",
+    "cn": "光学媒体（不论是否录制）"
+  },
+  {
+    "code": "852341",
+    "text": "852341 - Optical media; unrecorded, excluding products of Chapter 37",
+    "cn": "未录制光学媒体"
+  },
+  {
+    "code": "852349",
+    "text": "852349 - Optical media; recorded, excluding products of Chapter 37",
+    "cn": "已录制光学媒体"
+  },
+  {
+    "code": "852351",
+    "text": "852351 - Semiconductor media; solid-state non-volatile storage devices, whether or not recorded, excluding products of Chapter 37",
+    "cn": "固态非易失性存储器件（SSD/闪存盘/SD卡等）"
+  },
+  {
+    "code": "852352",
+    "text": "852352 - Semiconductor media; smart cards, whether or not recorded, excluding products of Chapter 37",
+    "cn": "智能卡（半导体媒体，不论是否录制）"
+  },
+  {
+    "code": "852359",
+    "text": "852359 - Semiconductor media; other than smart cards, whether or not recorded, excluding products of Chapter 37",
+    "cn": "其他半导体媒体（非智能卡，不论是否录制）"
+  },
+  {
+    "code": "852380",
+    "text": "852380 - Media n.e.c. in heading 8523, whether or not recorded, excluding products of Chapter 37",
+    "cn": "8523品目其他媒体（不论是否录制）"
+  },
+  {
+    "code": "852390",
+    "text": "852390 - Media, unrecorded; prepared products n.e.s. in heading no. 8523, for sound or similar recording of other phenomena (excluding products of chapter 37)",
+    "cn": "未录制媒体：8523品目其他制备产品"
+  },
+  {
+    "code": "854210",
+    "text": "854210 - Electronic integrated circuits; cards incorporating an electronic integrated circuit (smart cards)",
+    "cn": "含集成电路的卡（智能卡）"
+  },
+  {
+    "code": "854232",
+    "text": "854232 - Electronic integrated circuits; memories",
+    "cn": "集成电路：存储器（DRAM/NAND等存储芯片）"
+  },
+  {
+    "code": "854151",
+    "text": "854151 - Semiconductors in the form of dice, whether or not processed, but not elsewise worked",
+    "cn": "半导体晶圆裸片（已切片未封装，含存储晶圆）"
+  },
+  {
+    "code": "854231",
+    "text": "854231 - Electronic integrated circuits; processors and controllers",
+    "cn": "集成电路：处理器及控制器（含存储主控芯片）"
+  },
+  {
+    "code": "854239",
+    "text": "854239 - Electronic integrated circuits; other",
+    "cn": "集成电路：其他（存储相关接口/辅助IC等）"
+  },
+  {
+    "code": "848610",
+    "text": "848610 - Machines for manufacture of boules or wafers of semiconductor materials",
+    "cn": "半导体圆片/晶锭制造机器设备（晶圆生长/切片）"
+  },
+  {
+    "code": "848620",
+    "text": "848620 - Machines for manufacture or assembly of semiconductor devices or IC",
+    "cn": "半导体器件/集成电路制造或装配机器设备（制造/封测机台）"
+  },
+  {
+    "code": "848630",
+    "text": "848630 - Machines for manufacture of flat panel displays",
+    "cn": "平板显示制造机器设备（显示面板，半导体制造设备类）"
+  },
+  {
+    "code": "848640",
+    "text": "848640 - Machines for manufacture of masks/reticles; alignment/focusing of wafers",
+    "cn": "半导体掩模/光刻对准机器设备"
+  },
+  {
+    "code": "848690",
+    "text": "848690 - Other machines for manufacture of semiconductor devices or IC",
+    "cn": "其他半导体制造/封测设备"
+  },
+  {
+    "code": "3818",
+    "text": "3818 - Chemical elements doped for use in electronics, in the form of discs, wafers or similar forms; chemical compounds doped for use in electronics",
+    "cn": "化学掺杂的半导体晶圆/晶片（晶圆厂原材料）"
+  },
+  {
+    "code": "2804",
+    "text": "2804 - Hydrogen, rare gases and other non-metals incl. silicon (semiconductor-grade)",
+    "cn": "高纯硅及其他非金属元素（半导体级硅）"
+  },
+  {
+    "code": "8471",
+    "text": "8471 - Automatic data processing machines and units thereof; magnetic/optical readers, transcribing machines",
+    "cn": "自动数据处理设备整机及部件（服务器/电脑含存储）"
+  },
+  {
+    "code": "847141",
+    "text": "847141 - Automatic data processing machines; comprising in same housing at least a central processing unit and an input and output unit, whether or not combined",
+    "cn": "主机（含CPU及输入输出单元的服务器/整机）"
+  }
+]
